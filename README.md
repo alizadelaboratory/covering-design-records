@@ -66,6 +66,14 @@ python verify_sca.py sequence-covering-arrays/*.txt
 
 Every line should end with `0 missing`. On Windows, name the files instead of using `*`. In `designs` each line is one block; in `sequence-covering-arrays` each line is one order of the events. Points and events are numbered from 1.
 
+## A proof checked by Lean
+
+For the smallest array, SCA(36; 4, 8), there is also a proof in [Lean](https://lean-lang.org), a language in which the computer checks every step. The file `lean/SCA_4_8_36.lean` proves that there are 36 rows, that every row is an ordering of all 8 events, and that any four events appear in every possible order. It does not prove that 36 is the smallest possible number. We checked it with Lean 4.37.1; no extra libraries are needed:
+
+```
+lean lean/SCA_4_8_36.lean
+```
+
 If you know an earlier result that is equal or better, please open an issue and we will correct this page.
 
 ## Licence
