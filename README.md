@@ -6,6 +6,8 @@ New upper bounds for two problems, with every design and array in full and two s
 
 Every comparison below is with the best value **we could find** on 30 December 2026. We do not claim that our numbers are the smallest possible.
 
+The same files are archived on Zenodo: [doi.org/10.5281/zenodo.25780441](https://doi.org/10.5281/zenodo.25780441).
+
 ## 1. Sequence covering arrays
 
 SCA(N; t, n) is a list of N orders of n events in which any t events appear in every possible order. It is used to test systems where the order of events matters. Fewer rows are better.
@@ -31,7 +33,7 @@ SCA(N; t, n) is a list of N orders of n events in which any t events appear in e
 | 5 | 13 | **364** | 373 |
 | 5 | 15 | **416** | 425 |
 
-An array for n events also works for fewer events, so SCA(48; 4, 12) also gives 48 for n = 11, where the best published value was 49.
+An array for n events also works for fewer events, so SCA(48; 4, 12) also gives 48 for n = 11, where the best published value was 49. In the same way SCA(96; 4, 32) follows from SCA(96; 4, 33) by leaving out one event, so these two are one result.
 
 The earlier values are the lower of two sources: the [table of J. Torres-Jimenez and co-authors](https://jtjresearch.com/?type=SCA) and the [arrays of M. Al-Hudban](https://doi.org/10.5281/zenodo.25065973). Our arrays were built from scratch: a group of symmetries is chosen, a few rows are searched by simulated annealing, and the symmetries give the rest. In some cases rows were then removed one at a time and the gaps closed by local search.
 
